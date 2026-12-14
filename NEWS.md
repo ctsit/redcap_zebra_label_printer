@@ -1,3 +1,8 @@
+# redcap_zebra_label_printer 0.5.2 (released 2026-12-14)
+- Bump fast-uri from 3.1.2 to 3.1.9 (@pbchase, #42)
+- Bump browserslist from 4.28.1 to 4.29.6 (@pbchase, #43)
+- Update dependencies with npm audit fix (@pbchase)
+
 # redcap_zebra_label_printer 0.5.1 (released 2026-06-16)
 - Bump fast-uri from 3.0.5 to 3.1.2 (@pbchase, #41)
 - Fix typos in the README.md (@pbchase)
